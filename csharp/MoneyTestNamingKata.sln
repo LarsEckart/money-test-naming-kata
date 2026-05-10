@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D7ECB4B5-65CF-4613-B9E8-0EC9D0B3046C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyTestNamingKata", "src\MoneyTestNamingKata\MoneyTestNamingKata.csproj", "{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{2A8BA381-411E-468A-B38E-FBA2A3E80B23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyTestNamingKata.Tests", "tests\MoneyTestNamingKata.Tests\MoneyTestNamingKata.Tests.csproj", "{1097AC71-75F8-43F9-80FA-E8F6A878B508}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1097AC71-75F8-43F9-80FA-E8F6A878B508}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1097AC71-75F8-43F9-80FA-E8F6A878B508}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1097AC71-75F8-43F9-80FA-E8F6A878B508}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1097AC71-75F8-43F9-80FA-E8F6A878B508}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DC741DF1-D643-42C8-8E61-6E6C30E9C0DF} = {D7ECB4B5-65CF-4613-B9E8-0EC9D0B3046C}
+		{1097AC71-75F8-43F9-80FA-E8F6A878B508} = {2A8BA381-411E-468A-B38E-FBA2A3E80B23}
+	EndGlobalSection
+EndGlobal

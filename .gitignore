@@ -1,0 +1,15 @@
+# Build outputs
+build/
+bin/
+obj/
+
+# Gradle
+.gradle/
+.kotlin/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
